@@ -1,0 +1,14 @@
+{
+  "name": "rspack-webpackhot-repro",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "rspack build",
+    "test": "npm run build && node dist/main.js"
+  },
+  "devDependencies": {
+    "@rspack/cli": "2.1.2",
+    "@rspack/core": "2.1.2"
+  }
+}
